@@ -1,75 +1,77 @@
 # Hotel Housekeeping Management System
 
+A SQL Server database project designed to manage hotel housekeeping operations, including rooms, housekeepers, cleaning tasks, supplies, schedules, and inspections.
+
 ## Project Overview
-The **Hotel Housekeeping Management System** is a relational database project developed using Microsoft SQL Server. It is designed to organize and manage hotel housekeeping operations, including rooms, housekeepers, tasks, schedules, supplies, and inspections.
+
+The project was developed in multiple phases as part of a Database Systems course.
+
+### Phase 1 – Database Design & Implementation
+- Designed the Entity Relationship Diagram (ERD).
+- Converted the ERD into relational tables using ER-to-Relational Mapping.
+- Implemented the database using Microsoft SQL Server.
+- Created tables, primary keys, foreign keys, and integrity constraints.
+- Defined database filegroups and database files.
+
+### Phase 2 – Data Manipulation & Querying
+- Implemented INSERT, UPDATE, DELETE, and TRUNCATE operations.
+- Retrieved and filtered data using WHERE, LIKE, BETWEEN, IN, and ORDER BY.
+- Applied subqueries and column/table aliases.
+- Implemented INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN.
+- Used aggregate functions: COUNT, SUM, AVG, MAX, and MIN.
+- Applied GROUP BY and HAVING.
+- Created, queried, and dropped SQL Views.
+
+## Database Tables
+
+The database consists of the following tables:
+
+- Rooms
+- Housekeepers
+- Tasks
+- Supplies
+- Schedules
+- TaskSupplies
+- Inspections
 
 ## Technologies Used
-- Microsoft SQL Server
-- SQL
-- DDL (Data Definition Language)
 
-## Database Structure
-The database consists of seven main tables:
-
-1. **Rooms** – Stores hotel room information.
-2. **Housekeepers** – Stores housekeeper information.
-3. **Tasks** – Stores housekeeping task details.
-4. **Supplies** – Stores available housekeeping supplies.
-5. **Schedules** – Organizes housekeeping task assignments.
-6. **Inspections** – Records inspection information.
-7. **TaskSupplies** – Resolves the many-to-many relationship between Tasks and Supplies.
-
-## Database Relationships
-- One-to-Many (1:M) relationships between Rooms, Housekeepers, Tasks, and Schedules.
-- One-to-Many (1:M) relationship between Schedules and Inspections.
-- Many-to-Many (M:N) relationship between Tasks and Supplies, implemented through the TaskSupplies junction table.
-
-## Database Constraints
-The project uses several SQL constraints to maintain data integrity:
-
-- PRIMARY KEY
-- FOREIGN KEY
-- UNIQUE
-- CHECK
-- DEFAULT
-- NOT NULL
-
-## Database Files
-The database was configured with:
-- MDF – Primary data file.
-- NDF – Secondary data file.
-- LDF – Transaction log files.
-
-## My Role & Contributions
-**Role: Team Leader & Database Designer**
-
-My responsibilities included:
-- Leading and coordinating an 8-member team.
-- Designing the Entity Relationship Diagram (ERD).
-- Creating the Mapping Diagram.
-- Collecting and integrating the SQL scripts developed by the team.
-- Implementing the Rooms and Inspections tables.
-- Helping organize database relationships and integrity constraints.
+- Microsoft SQL Server 2022
+- SQL (T-SQL)
+- SQL Server Management Studio (SSMS)
+- GitHub
 
 ## Repository Structure
+
 ```text
-hotel-housekeeping-management-system/
+Hotel-Housekeeping-Management-System/
 │
-├── SQL/
-│   └── HotelHousekeeping.sql
+├── Phase 1/
+│   └── SQL/
+│       └── Phase1.sql
 │
-├── Diagrams/
-│   ├── ERD.drawio
-│   └── Mapping.drawio
-│
-├── Screenshots/
+├── Phase 2/
+│   └── SQL/
+│       └── Phase2.sql
 │
 └── README.md
 ```
 
+## Team Contribution
+
+**Role: Team Leader**
+
+- Led a team of 8 members.
+- Participated in database design and ERD development.
+- Worked on ER-to-Relational Mapping.
+- Contributed to SQL database implementation.
+- Coordinated and integrated team members' work.
+- Contributed to Phase 2 SQL queries and database operations.
+
 ## Project Status
-Completed – Database Design and Implementation Phase.
+
+Phase 1 and Phase 2 completed.
 
 ---
 
-**Academic Team Project**
+This project demonstrates practical experience in relational database design, SQL Server implementation, data manipulation, data retrieval, joins, aggregate functions, and views.
